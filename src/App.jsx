@@ -26,7 +26,7 @@ const App = () => {
     <div className=" flex lg:flex-row flex-col gap-5 w-full">
       <form
         onSubmit={submitHandler}
-        className="flex flex-col  lg:w-1/2 gap-10"
+        className="flex flex-col  lg:w-1/2 gap-10 px-6"
       >
         <div className="flex flex-col gap-4">
           <h2 className="font-bold text-4xl text-white">Add Notes</h2>
@@ -64,7 +64,7 @@ const App = () => {
             return (
               <div
                 key={index}
-                className="bg-cover bg-[url('https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png')] flex flex-col justify-between text-black p-4 rounded h-62 w-50"
+                className="bg-cover overflow-auto no-scrollbar bg-[url('https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png')] flex flex-col justify-between text-black p-4 rounded h-62 w-50"
               >
                 <div>
                   <h3 className="leading-tight font-bold text-lg mb-2">
@@ -78,7 +78,7 @@ const App = () => {
                   onClick={() => {
                     deleteNote(index);
                   }}
-                  className="bg-red-500 text-white px-4 py-2 font-bold text-xs rounded active:scale-95"
+                  className="bg-red-500   text-white px-4 py-2 font-bold text-xs rounded active:scale-95"
                 >
                   Delete
                 </button>
